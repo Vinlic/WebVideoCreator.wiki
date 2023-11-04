@@ -1,8 +1,10 @@
-**这个页面展示了一些不同渲染底层的视频案例，他们都使用WebVideoCreator捕获渲染，还没有给他们匹配音乐，所以您听不到声音。**
+**这个页面展示了一些不同渲染底层的视频案例，他们都使用WebVideoCreator捕获渲染，部分视频未配音。**
 
+以下例子展示数字人合成效果：
+
+https://github.com/Vinlic/WebVideoCreator/assets/20235341/779edaf9-f1f1-4f92-8d10-bb6ed9ee64c3
 
 ***
-
 
 以下案例来自 [codrops](https://tympanus.net/codrops) ，它使用canvas渲染画面：
 
@@ -39,9 +41,3 @@ https://github.com/Vinlic/WebVideoCreator/assets/20235341/89e3e5ac-db57-4f99-80f
 https://github.com/Vinlic/WebVideoCreator/assets/20235341/87c369bb-8731-47b8-b42b-e3c635b40da4
 
 https://github.com/Vinlic/WebVideoCreator/assets/20235341/c8af7df6-ffe5-492e-ae16-01fac5b1a29a
-
-***
-
-以下例子展示数字人合成效果：
-
-https://github.com/Vinlic/WebVideoCreator/assets/20235341/779edaf9-f1f1-4f92-8d10-bb6ed9ee64c3

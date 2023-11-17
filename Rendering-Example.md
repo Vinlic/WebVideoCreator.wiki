@@ -1,6 +1,10 @@
 **这个页面展示了一些不同渲染底层的视频案例，他们都使用WebVideoCreator捕获渲染，部分视频未配音。**
 
-以下例子展示数字人合成效果：
+以下案例展示内容创作合成效果：
+
+https://github.com/Vinlic/WebVideoCreator/assets/20235341/d237fe7c-3690-4d03-beb7-e551ab77f8df
+
+以下案例展示数字人合成效果：
 
 https://github.com/Vinlic/WebVideoCreator/assets/20235341/779edaf9-f1f1-4f92-8d10-bb6ed9ee64c3
 
